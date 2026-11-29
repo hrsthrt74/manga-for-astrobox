@@ -1,0 +1,81 @@
+{
+  "item": {
+    "id": "979808745000",
+    "restype": "watchface",
+    "name": "MAnGA! 漫画风表盘",
+    "description": "MAnGA! 漫画风表盘\n\n- 漫画风格设计\n\n- 时间清晰可读\n\n- 多设备适配",
+    "preview": [
+      "media/preview0.png",
+      "media/preview1.png",
+      "media/preview2.png"
+    ],
+    "icon": "media/icon.png",
+    "cover": "media/cover.png",
+    "author": [
+      {
+        "name": "hrsthrt74",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "交流群",
+      "url": "https://qm.qq.com/q/SIP7zcHw42",
+      "icon": "chat-circle"
+    }
+  ],
+  "downloads": {
+    "xmrw5": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource.bin",
+      "versionCode": 65536
+    },
+    "xmrw5xring": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource.bin",
+      "versionCode": 65536
+    },
+    "xmrw6": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource.bin",
+      "versionCode": 65536
+    },
+    "xmb10": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource-xmb10.bin",
+      "versionCode": 65536
+    },
+    "xmb10nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource-xmb10.bin",
+      "versionCode": 65536
+    },
+    "xmb10p": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource-xmb10p.bin",
+      "versionCode": 65536
+    },
+    "xmb11": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource-xmb10.bin",
+      "versionCode": 65536
+    },
+    "xmb11nfc": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource-xmb10.bin",
+      "versionCode": 65536
+    },
+    "xmb9p": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource-xmb10p.bin",
+      "versionCode": 65536
+    },
+    "xmws5": {
+      "version": "1.0.0",
+      "file_name": "downloads/resource-xmws5.bin",
+      "versionCode": 65536
+    }
+  },
+  "ext": {}
+}
